@@ -45,6 +45,11 @@ hierin is $v_g$ de valsnelheid zonder extern E-veld.
 Laat zien dat bovenstaande vergelijking voor de straal van de oliedruppel geldt.
 ```
 
+```python
+
+```
+
+
 ```{figure} Figures/Millikan/Mill_forces.png
 ---
 width: 40%
@@ -56,6 +61,10 @@ Een handigheid die we kunnen toepassen is het elektrische veld omdraaien. Door d
 
 ``` {exercise}
 Voer bovenstaande exercitie uit en geef de vergelijking die je krijgt voor de elektrische lading.
+```
+
+```python
+
 ```
 
 ## Apparatuur
