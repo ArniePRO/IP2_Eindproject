@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object class="org.opensourcephysics.cabrillo.tracker.TrackerPanel">
+    <property name="semantic_version" type="string">6.3.5</property>
+    <property name="width" type="double">2560.0</property>
+    <property name="height" type="double">1440.0</property>
+    <property name="magnification" type="double">0.5</property>
+    <property name="center_x" type="int">621</property>
+    <property name="center_y" type="int">375</property>
+    <property name="videoclip" type="object">
+    <object class="org.opensourcephysics.media.core.VideoClip">
+        <property name="video" type="object">
+        <object class="org.opensourcephysics.media.xuggle.XuggleVideo">
+            <property name="path" type="string">calibratie_eikschijf.mp4</property>
+            <property name="start_times" type="array" class="[D">
+                <property name="array" type="string">{0.0,33.333,66.666,100,133.344,166.700,200.011,233.355,266.677,300.022,333.422,366.688,400.055,433.344,466.677,500.088,533.355,566.722,600.111,633.355,666.722,700.111,733.366,766.700,800.055,833.366,866.722,900.088,933.388,966.822,1000.088,1033.466,1066.911,1100.066,1133.466,1166.722,1200.055,1233.388,1266.733,1300.077,1333.400,1366.733,1400.066,1433.400,1466.733,1500.144,1533.411,1566.733,1600.066,1633.411,1666.755,1700.066,1733.400,1766.800,1800.066,1833.433,1866.766,1900.111,1933.422,1966.755,2000.111,2033.433,2066.755,2100.088,2133.466,2166.777,2200.144,2233.433,2266.777,2300.111,2333.433,2366.766,2400.122,2433.433,2466.788,2500.133,2533.444,2566.788,2600.133,2633.455,2666.800,2700.122,2733.455,2766.788,2800.122,2833.455,2866.788,2900.155,2933.455,2966.822,3000.133,3033.477,3066.800,3100.144,3133.477,3166.800,3200.144,3233.477,3266.811,3300.133,3333.611,3366.811,3400.144,3433.477,3466.844,3500.155,3533.522,3566.822,3600.155,3633.533,3666.833,3700.155,3733.611,3766.866,3800.155,3833.488,3867.088,3900.166,3933.500,3966.877,4000.166,4033.511,4066.855,4100.177,4133.700,4166.833,4200.255,4233.511,4267.066,4300.177,4333.533,4366.866,4400.233,4433.555,4466.855,4500.377,4533.588,4566.877,4600.211,4633.777,4666.866,4700.211,4733.633,4766.877,4800.200,4833.533,4866.866,4900.233,4933.544,4966.888,5000.255,5033.544,5066.877,5100.211,5133.588,5166.900,5200.211,5233.555,5266.888,5300.222,5333.644,5366.900,5400.222,5433.555,5467.077,5500.255,5533.588,5566.977,5600.233,5633.566,5666.900,5700.244,5733.588,5766.922,5800.244,5833.577,5866.911,5900.244,5933.577,5966.911,6000.444,6033.588,6066.911,6100.266,6133.611,6167,6200.366,6233.622,6266.933,6300.600,6333.600,6366.933,6400.311,6433.600,6466.955,6500.266,6533.611,6566.944,6600.266,6633.611,6666.944,6700.300,6733.611,6766.955,6800.277,6833.622,6866.966,6900.322,6933.622,6966.955,7000.288,7033.633,7066.966,7100.300,7133.633,7166.966,7200.288,7233.633,7266.966,7300.311,7333.666,7366.966,7400.300,7433.666,7466.966,7500.322,7533.655,7566.977,7600.311,7633.655,7667.011,7700.766,7733.655,7766.988,7800.322,7833.666,7866.988,7900.333,7933.677,7967,8000.333,8033.666,8067.055,8100.322,8133.677,8167,8200.333,8233.688,8267.022,8300.333,8333.677,8367.011,8400.344,8433.677,8467.011,8500.344,8533.711,8567.022,8600.355,8633.688,8667.033,8700.355,8733.700,8767.033,8800.377,8833.700,8867.033,8900.366,8933.700,8967.133,9000.377,9033.733,9067.033,9100.377,9133.711,9167.055,9200.411,9233.711,9267.044,9300.377,9333.722,9367.044,9400.388,9433.722,9467.077,9500.466,9533.722,9567.055,9600.388,9633.733,9667.055,9700.433,9733.766,9767.066,9800.411,9833.733,9867.088,9900.411,9933.744,9967.077,10000.433,10033.744,10067.077,10100.411,10133.766,10167.088,10200.422,10233.744,10267.111,10300.488,10333.755,10367.088,10400.433,10433.755,10467.100,10500.433,10533.777,10567.322,10600.433,10633.777,10667.500,10700.466,10733.777,10767.122,10800.444,10833.777,10867.111,10900.444,10933.811,10967.122,11000.455,11033.788,11067.122,11100.455,11133.788,11167.188,11200.455,11233.800,11267.144,11300.455,11333.800,11367.144,11400.466,11433.811,11467.144,11500.477,11533.811,11567.144,11600.477,11633.833,11667.144,11700.500,11733.811,11767.155,11800.533,11833.811,11867.155,11900.488,11933.822,11967.166,12000.488,12033.833,12067.155,12100.488,12133.844,12167.166,12200.500,12233.833,12267.166,12300.600,12333.844,12367.166,12400.522,12433.855,12467.177,12500.511,12533.844,12567.177,12600.511,12633.844,12667.188,12700.511,12733.855,12767.188,12800.522,12833.866,12867.188,12900.522,12933.866,12967.200,13000.522,13033.866,13067.200,13100.544,13133.877,13167.200,13200.544,13233.888,13267.233,13300.544,13333.888,13367.222,13400.555,13433.877,13467.211,13500.600,13533.888,13567.233,13600.622,13633.888,13667.222,13700.566,13733.900,13767.255,13800.566,13833.900,13867.233,13900.577,13933.911,13967.233,14000.577,14033.911,14067.244,14100.577,14133.911,14167.244,14200.600,14233.922,14267.255,14300.577,14333.933,14367.244,14400.588,14433.933,14467.255,14500.588,14533.933,14567.255,14600.611,14633.933,14667.277,14700.600,14733.933,14767.266,14800.600,14833.944,14867.266,14900.622,14933.944,14967.288,15000.877,15033.944,15067.277,15100.655,15133.955,15167.288,15200.633,15233.955,15267.322,15300.644,15334.011,15367.300,15400.655,15433.966,15467.322,15500.644,15534.022,15567.311,15600.644,15634,15667.322,15700.677,15734,15767.322,15800.644,15833.977,15867.322,15900.700,15933.988,15967.322,16000.677,16034,16067.333,16100.655,16134.044,16167.322,16200.655,16234.011,16267.344,16300.677,16334.011,16367.355,16400.700,16434.055,16467.355,16500.677,16534.033,16567.344,16600.688,16634.033,16667.377,16700.700,16734.033,16767.366,16800.700,16834.377,16867.366,16900.700,16934.033,16967.366,17000.700,17034.066,17067.366,17100.711,17134.044,17167.377,17200.733,17234.044,17267.411,17300.722,17334.044,17367.388,17400.733,17434.188,17467.488,17501.055,17534.066,17567.388,17600.744,17634.055,17667.388,17700.733,17734.077,17767.422,17800.722,17834.066,17867.400,17901.044,17934.077,17967.400,18000.800,18034.077,18067.444,18100.744,18134.088,18167.422,18200.755,18234.077,18267.411,18300.744,18334.088,18367.444,18400.755,18434.111,18467.844,18500.788,18534.100,18567.466,18600.755,18634.100,18667.433,18700.766,18734.155,18767.444,18800.766,18834.111,18867.444,18900.877,18934.122,18967.555,19000.911,19034.211,19067.455,19100.800,19134.200,19167.566,19200.933,19234.200,19267.533,19300.788,19334.133,19367.700,19400.788,19434.133,19467.466,19500.800,19534.144,19567.788,19600.833,19634.155,19667.511,19700.877,19734.155,19767.766,19800.811,19834.433,19867.488,19900.833,19934.166,19967.488,20001.877,20034.155,20067.888,20100.855,20134.155,20167.500,20200.822,20234.177,20267.533,20300.877,20334.166,20367.733,20400.833,20434.166,20467.500,20500.855,20534.177,20567.544,20600.844,20634.188,20667.511,20701.022,20734.244,20767.522,20800.855,20834.188,20867.522,20900.866,20934.200,20967.522,21000.866,21034.200,21067.533,21100.866,21134.233,21167.533,21200.866,21234.200,21267.533,21300.866,21334.244,21367.533,21400.866,21434.200,21467.533,21500.877,21534.266,21567.622,21600.955,21634.244,21667.555,21700.888,21734.233,21767.555,21800.888,21834.300,21867.566,21900.900,21934.233,21967.566,22000.944,22034.233,22067.566,22100.911,22134.233,22167.600,22200.955,22234.244,22267.577,22301.211,22334.244,22367.577,22401.300,22434.244,22467.588,22500.922,22534.255,22567.588,22600.922,22634.255,22667.633,22700.933,22734.266,22767.588,22800.933,22834.266,22867.600,22900.944,22934.288}</property>
+            </property>
+            <property name="duration" type="double">23.0885</property>
+            <property name="frame_count" type="int">689</property>
+            <property name="frame_rate" type="int">30</property>
+            <property name="platform" type="string">Java</property>
+        </object>
+        </property>
+        <property name="video_framecount" type="int">689</property>
+        <property name="startframe" type="int">0</property>
+        <property name="stepsize" type="int">1</property>
+        <property name="stepcount" type="int">689</property>
+        <property name="starttime" type="double">0.0</property>
+        <property name="readout" type="string">frame</property>
+        <property name="playallsteps" type="boolean">true</property>
+    </object>
+    </property>
+    <property name="clipcontrol" type="object">
+    <object class="org.opensourcephysics.media.core.StepperClipControl">
+        <property name="rate" type="double">1.0</property>
+        <property name="delta_t" type="double">33.33472222222222</property>
+        <property name="frame" type="int">28</property>
+    </object>
+    </property>
+    <property name="coords" type="object">
+    <object class="org.opensourcephysics.media.core.ImageCoordSystem">
+        <property name="fixedorigin" type="boolean">true</property>
+        <property name="fixedangle" type="boolean">true</property>
+        <property name="fixedscale" type="boolean">true</property>
+        <property name="locked" type="boolean">false</property>
+        <property name="framedata" type="array" class="[Lorg.opensourcephysics.media.core.ImageCoordSystem$FrameData;">
+            <property name="[0]" type="object">
+            <object class="org.opensourcephysics.media.core.ImageCoordSystem$FrameData">
+                <property name="xorigin" type="double">1289.0</property>
+                <property name="yorigin" type="double">994.0</property>
+                <property name="angle" type="double">3.8568009855898424</property>
+                <property name="xscale" type="double">5780.545837002328</property>
+                <property name="yscale" type="double">5780.545837002328</property>
+            </object>
+            </property>
+        </property>
+    </object>
+    </property>
+    <property name="time_unit" type="string">s</property>
+    <property name="length_unit" type="string">m</property>
+    <property name="mass_unit" type="string">kg</property>
+    <property name="radians" type="boolean">false</property>
+    <property name="units_visible" type="boolean">true</property>
+    <property name="tracks" type="collection" class="java.util.ArrayList">
+        <property name="item" type="object">
+        <object class="org.opensourcephysics.cabrillo.tracker.CoordAxes">
+            <property name="name" type="string">Assen</property>
+            <property name="color" type="object">
+            <object class="java.awt.Color">
+                <property name="red" type="int">200</property>
+                <property name="green" type="int">0</property>
+                <property name="blue" type="int">200</property>
+                <property name="alpha" type="int">255</property>
+            </object>
+            </property>
+            <property name="footprint" type="string">Footprint.BoldSimpleAxes</property>
+            <property name="visible" type="boolean">true</property>
+            <property name="trail" type="boolean">false</property>
+        </object>
+        </property>
+        <property name="item" type="object">
+        <object class="org.opensourcephysics.cabrillo.tracker.TapeMeasure">
+            <property name="name" type="string">kalibratie-stick A</property>
+            <property name="color" type="object">
+            <object class="java.awt.Color">
+                <property name="red" type="int">0</property>
+                <property name="green" type="int">0</property>
+                <property name="blue" type="int">255</property>
+                <property name="alpha" type="int">255</property>
+            </object>
+            </property>
+            <property name="footprint" type="string">Footprint.BoldDoubleTarget</property>
+            <property name="visible" type="boolean">true</property>
+            <property name="trail" type="boolean">false</property>
+            <property name="fixedtape" type="boolean">true</property>
+            <property name="fixedlength" type="boolean">true</property>
+            <property name="readonly" type="boolean">false</property>
+            <property name="stickmode" type="boolean">true</property>
+            <property name="framedata" type="array" class="[Lorg.opensourcephysics.cabrillo.tracker.TapeMeasure$FrameData;">
+                <property name="[0]" type="object">
+                <object class="org.opensourcephysics.cabrillo.tracker.TapeMeasure$FrameData">
+                    <property name="x1" type="double">-3724.326317980101</property>
+                    <property name="y1" type="double">1040.6773848653347</property>
+                    <property name="x2" type="double">2042.643850167798</property>
+                    <property name="y2" type="double">644.7414640686279</property>
+                </object>
+                </property>
+            </property>
+            <property name="worldlengths" type="array" class="[Ljava.lang.Double;">
+                <property name="[0]" type="double">1.0</property>
+            </property>
+        </object>
+        </property>
+        <property name="item" type="object">
+        <object class="org.opensourcephysics.cabrillo.tracker.TapeMeasure">
+            <property name="name" type="string">kalibratie-stick B</property>
+            <property name="color" type="object">
+            <object class="java.awt.Color">
+                <property name="red" type="int">0</property>
+                <property name="green" type="int">0</property>
+                <property name="blue" type="int">255</property>
+                <property name="alpha" type="int">255</property>
+            </object>
+            </property>
+            <property name="footprint" type="string">Footprint.BoldDoubleTarget</property>
+            <property name="visible" type="boolean">true</property>
+            <property name="trail" type="boolean">false</property>
+            <property name="fixedtape" type="boolean">true</property>
+            <property name="fixedlength" type="boolean">true</property>
+            <property name="readonly" type="boolean">false</property>
+            <property name="stickmode" type="boolean">true</property>
+            <property name="framedata" type="array" class="[Lorg.opensourcephysics.cabrillo.tracker.TapeMeasure$FrameData;">
+                <property name="[0]" type="object">
+                <object class="org.opensourcephysics.cabrillo.tracker.TapeMeasure$FrameData">
+                    <property name="x1" type="double">519.9943647539807</property>
+                    <property name="y1" type="double">1112.9744296342892</property>
+                    <property name="x2" type="double">2088.0456541916838</property>
+                    <property name="y2" type="double">1007.6798843562929</property>
+                </object>
+                </property>
+            </property>
+            <property name="worldlengths" type="array" class="[Ljava.lang.Double;">
+                <property name="[0]" type="double">0.27187442475654033</property>
+            </property>
+        </object>
+        </property>
+    </property>
+    <property name="selectedtrack" type="string">kalibratie-stick B</property>
+    <property name="dividers" type="array" class="[D">
+        <property name="array" type="string">{0.762423417290674,0.5719381688466112,1.0,0.4479237576582709}</property>
+    </property>
+    <property name="selected_view_types" type="array" class="[I">
+        <property name="array" type="string">{0,1,2,3}</property>
+    </property>
+    <property name="selected_track_views" type="string">null,null;null,null;null,null;null,null</property>
+    <property name="toolbar" type="object">
+    <object class="org.opensourcephysics.cabrillo.tracker.TToolBar">
+        <property name="trace" type="boolean">false</property>
+        <property name="position" type="boolean">true</property>
+        <property name="velocity" type="boolean">false</property>
+        <property name="acceleration" type="boolean">false</property>
+        <property name="labels" type="boolean">true</property>
+        <property name="multiply_by_mass" type="boolean">false</property>
+        <property name="trail_length" type="int">15</property>
+        <property name="stretch" type="int">1</property>
+        <property name="stretch_acceleration" type="int">1</property>
+    </object>
+    </property>
+</object>
